@@ -1,4 +1,4 @@
-# MihirRise
+# MihirRise — Mihir Group
 
 A simple construction purchase app: indent → purchase order → approval → material receipt (GRN) → bill check (3-way match).
 
